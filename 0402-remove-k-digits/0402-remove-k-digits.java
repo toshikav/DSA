@@ -14,18 +14,13 @@ class Solution {
         while (k > 0 && !stk.isEmpty()){
             stk.pop();
             k--;
-        }
+        }   
         
-        
-        while (!stk.isEmpty()){
-            ans.append(stk.pop());
-        }
+        while (!stk.isEmpty())  ans.append(stk.pop());
         ans.reverse();
 
-        while (ans.length() > 0 && ans.charAt(0) == '0'){
-            ans.deleteCharAt(0);
-        }
-
+        while (ans.length() > 0 && ans.charAt(0) == '0')  ans.deleteCharAt(0);
+    
         return ans.length() > 0 ? ans.toString() : "0";
     }
 }
