@@ -2,7 +2,7 @@ class Solution {
     public String removeKdigits(String num, int k) {
         Stack<Character> stk = new Stack<>();
         StringBuilder ans = new StringBuilder();
-        
+
         for (char digit : num.toCharArray()){
             while (!stk.isEmpty() && k > 0 && stk.peek() > digit){
                 stk.pop();
@@ -26,10 +26,6 @@ class Solution {
             ans.deleteCharAt(0);
         }
 
-        if (ans.length() > 0){
-            return ans.toString();
-        }
-
-        return "0";
+        return ans.length() > 0 ? ans.toString() : "0";
     }
 }
