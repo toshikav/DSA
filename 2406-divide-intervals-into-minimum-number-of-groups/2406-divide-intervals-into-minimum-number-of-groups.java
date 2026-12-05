@@ -2,7 +2,7 @@ class Solution {
     public int minGroups(int[][] intervals) {
         int endPoint = 0;
         int count = 0;
-        
+
         int start[] = new int[intervals.length];
         int end[] = new int[intervals.length];
 
@@ -13,8 +13,6 @@ class Solution {
 
         Arrays.sort(start);
         Arrays.sort(end);
-
-        
 
         for (int s : start ){
             if (s > end[endPoint]){
