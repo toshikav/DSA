@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/toshikav/DSA/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/toshikav/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/toshikav/DSA/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/toshikav/DSA/tree/master/0100-same-tree) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/toshikav/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/toshikav/DSA/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/toshikav/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/toshikav/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/toshikav/DSA/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/toshikav/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0204-count-primes](https://github.com/toshikav/DSA/tree/master/0204-count-primes) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/toshikav/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/toshikav/DSA/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/toshikav/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/toshikav/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/toshikav/DSA/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/toshikav/DSA/tree/master/0131-palindrome-partitioning) |
 | [0797-all-paths-from-source-to-target](https://github.com/toshikav/DSA/tree/master/0797-all-paths-from-source-to-target) |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/toshikav/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/toshikav/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/toshikav/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/toshikav/DSA/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/toshikav/DSA/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/toshikav/DSA/tree/master/0131-palindrome-partitioning) |
 | [0316-remove-duplicate-letters](https://github.com/toshikav/DSA/tree/master/0316-remove-duplicate-letters) |
@@ -472,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/toshikav/DSA/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/toshikav/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/toshikav/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1260-shift-2d-grid](https://github.com/toshikav/DSA/tree/master/1260-shift-2d-grid) |
