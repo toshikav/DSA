@@ -2,24 +2,20 @@ class Solution {
     public int minimumBuckets(String hamsters) {
         int count = 0;
         int n = hamsters.length();
-        int fed[] = new int[n];
 
         for (int i=0; i<n; i++){
-            if (hamsters.charAt(i) == 'H'){
-                if (i-1 >= 0 && fed[i-1] == 1){
-                    continue;
-                }
-                if (i+1 < n && hamsters.charAt(i+1) != 'H'){
-                    fed[i+1] = 1;
-                    count++;
-                }
-                else if (i-1 >= 0 && hamsters.charAt(i-1) == '.'){
-                    fed[i-1] = 1;
-                    count++;
-                }
-                else {
-                    return -1;
-                }
+            if (hamsters.charAt(i) != 'H'){
+                continue;
+            }
+            if (i+1 < n && hamsters.charAt(i+1) == '.'){
+                count++;
+                i+=2;
+            }
+            else if (i > 0 && hamsters.charAt(i-1) == '.'){
+                count++;
+            }
+            else {
+                return -1;
             }
         }
         return count;
