@@ -10,16 +10,12 @@ class Solution {
             sum += num;
         }
         for (int i=0; i<nums.length; i++){
-            long avgL = 0;
-            long avgR = 0;
             leftSum += nums[i];
             rightSum = sum - leftSum;
-            avgL = leftSum / (i+1);
-            if (i == nums.length - 1){
-                avgR = 0;
-            } else{
-                avgR = rightSum / (nums.length - i - 1);
-            }
+            long avgL = leftSum / (i+1);
+
+            long avgR = (i == nums.length - 1) ? 0 : rightSum / (nums.length - i - 1);
+            
             long diff = Math.abs(avgL - avgR);
 
             if (diff < min){
