@@ -1,17 +1,13 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        HashMap<Integer, Integer> mp = new HashMap<>();
+        int pos[] = new int[1_000_001];
 
-        for (int i=0; i<nums.length; i++)   mp.put(nums[i], i);
+        for (int i=0; i<nums.length; i++)   pos[nums[i]] = i;
     
-        for (int operation[] : operations){
-            int old = operation[0];
-            int replace = operation[1];
-            int idx = mp.get(old);
-
-            nums[idx] = replace;
-            mp.remove(old);
-            mp.put(replace, idx);
+        for (int op[] : operations){
+            int idx = pos[op[0]];
+            nums[idx] = op[1];
+            pos[op[1]] = idx;        
         }
         return nums;
     }
