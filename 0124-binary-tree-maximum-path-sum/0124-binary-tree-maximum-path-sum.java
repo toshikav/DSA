@@ -19,17 +19,12 @@ class Solution {
         dfs(root);
         return sum;
     }
-
     private int dfs (TreeNode root){
-        if (root == null){
-            return 0;
-        }
+        if (root == null)  return 0;
 
         int left = Math.max(0, dfs(root.left));
         int right = Math.max(0, dfs(root.right));
-
         int path = root.val + left + right;
-
         sum = Math.max(sum, path);
         
         return root.val + Math.max(left, right);
