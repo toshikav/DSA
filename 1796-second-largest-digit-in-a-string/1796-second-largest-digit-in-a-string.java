@@ -1,21 +1,15 @@
 class Solution {
     public int secondHighest(String s) {
-        int ans = -1;
-        int max = -1;
+       boolean seen = false;
 
-        for (int i=0; i<s.length(); i++){
-            if (Character.isDigit(s.charAt(i)) ){
-                int num = s.charAt(i) - '0';
-
-                if (num > max){
-                    ans = max;
-                    max = num;
+        for (char c : "9876543210".toCharArray()){
+            if (s.indexOf(c) >= 0){
+                if (seen){
+                    return c - '0';
                 }
-                else if (num < max && num > ans){
-                    ans =  num;
-                }
-            }            
+                seen = true;
+            }
         }
-        return ans;
+        return -1;
     }
 }
